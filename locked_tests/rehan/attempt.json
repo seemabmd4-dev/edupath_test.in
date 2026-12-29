@@ -1,0 +1,18 @@
+{
+  "student_name": "REHAN",
+  "folder": "rehan",
+  "score": 1,
+  "wrong": 6,
+  "skipped": 43,
+  "total": 50,
+  "submitted_at": "28 Dec 2026, 09:55 PM",
+  "answers": {
+    "1": "A",
+    "2": "B",
+    "3": "C",
+    "4": "D",
+    "6": "C",
+    "7": "C",
+    "8": "D"
+  }
+}

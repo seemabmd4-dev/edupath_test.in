@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDUPATH | Class 10 Maths 50 PYQ MCQ Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); }
+    * { -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7ff;
+      background-image:
+        radial-gradient(rgba(79, 70, 229, 0.08) 1px, transparent 1px),
+        linear-gradient(155deg, #f8fafc 0%, #eef2ff 48%, #f0f9ff 100%);
+      background-size: 22px 22px, 100% 100%;
+      min-height: 100vh;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .orb {
+      position: fixed; border-radius: 9999px; filter: blur(75px);
+      z-index: -1; opacity: 0.42; animation: floatOrb 12s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate(0px, 0px) scale(1); }
+      100% { transform: translate(35px, 28px) scale(1.08); }
+    }
+    @keyframes slideUpFade {
+      0% { opacity: 0; transform: translateY(14px) scale(0.985); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.93); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .anim-enter { animation: slideUpFade 0.32s var(--ease-out-expo) both; }
+    .anim-pop { animation: popIn 0.25s var(--ease-out-expo) both; }
+    .day-card {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.96);
+      box-shadow: 0 20px 55px -16px rgba(79, 70, 229, 0.14), 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    .brand-gradient { background: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #7c3aed 100%); }
+    .option-btn { transition: all 0.2s var(--ease-out-expo); }
+    .option-btn:hover { transform: translateY(-1.5px); border-color: #a5b4fc; background: #f5f7ff; }
+    .option-btn.selected {
+      background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+      border-color: #4f46e5; color: #312e81;
+      box-shadow: 0 8px 20px -6px rgba(79, 70, 229, 0.28);
+    }
+    .option-btn.selected .opt-badge { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+    .star-btn { transition: transform 0.2s var(--ease-out-expo), color 0.15s; }
+    .star-btn:hover { transform: scale(1.22); }
+    .rank-1 {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1.5px solid #f59e0b;
+      box-shadow: 0 10px 24px -10px rgba(245, 158, 11, 0.35);
+    }
+    .rank-2 {
+      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      border: 1.5px solid #94a3b8;
+      box-shadow: 0 8px 20px -10px rgba(100, 116, 139, 0.3);
+    }
+    .rank-3 {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px solid #ea580c;
+      box-shadow: 0 8px 20px -10px rgba(234, 88, 12, 0.3);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-600 selection:text-white">
+
+  <div class="orb w-72 h-72 bg-indigo-300 top-[-40px] left-[-60px]"></div>
+  <div class="orb w-80 h-80 bg-sky-200 bottom-[-60px] right-[-60px]" style="animation-delay: -5s;"></div>
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-xl border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <img id="navLogo" src="" alt="EDUPATH Logo" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover ring-2 ring-indigo-200 shadow-sm hidden shrink-0" />
+        <div id="navLogoFallback" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full brand-gradient flex items-center justify-center font-extrabold text-white text-base sm:text-lg shadow-md shrink-0">E</div>
+        <div class="min-w-0">
+          <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-none truncate">EDUPATH</h1>
+          <p class="text-[10px] sm:text-[11px] font-semibold text-indigo-600 mt-0.5 truncate">Edupath &bull; Syed Muhammad Imran</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button type="button" onclick="openScoreboard()" class="px-2.5 sm:px-3.5 py-2 rounded-xl text-[11px] sm:text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition active:scale-95">
+          Scoreboard
+        </button>
+        <button type="button" onclick="openAdminModal()" class="px-2.5 sm:px-3.5 py-2 rounded-xl text-[11px] sm:text-xs font-bold text-white brand-gradient shadow-md hover:opacity-95 transition active:scale-95">
+          Admin
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-3 sm:px-4 py-5 sm:py-9">
+
+    <!-- 1. Name Entry Screen -->
+    <section id="entrySection" class="max-w-md mx-auto anim-enter">
+      <div class="day-card rounded-[26px] sm:rounded-[30px] p-5 sm:p-9 text-center">
+        <div class="flex justify-center mb-4 sm:mb-5">
+          <img id="entryLogo" src="" alt="EDUPATH Logo" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover ring-4 ring-indigo-100 shadow-xl hidden" />
+          <div id="entryLogoFallback" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full brand-gradient flex items-center justify-center font-black text-white text-3xl sm:text-4xl shadow-xl">E</div>
+        </div>
+
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100 mb-3">
+          <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span> Live Board MCQ Portal
+        </span>
+        <h2 id="testTitleDisplay" class="text-lg sm:text-2xl font-extrabold text-slate-900 mb-1.5 leading-tight">Class 10 Maths Standard: 50 PYQ &amp; Figure MCQs</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
+          Pehle apna naam dalein (<b>ek naam sirf ek hi baar</b> registered hoga). Test submit hote hi <span class="font-bold text-rose-600">lock</span> ho jayega aur wapas aane par aapko <b>Right/Wrong Review</b> dikhega.
+        </p>
+
+        <div class="flex items-center justify-center gap-3 sm:gap-4 mb-5 text-xs font-bold text-slate-600 bg-slate-50 rounded-2xl py-3 px-2 border border-slate-200/70">
+          <span id="metaQuestions">50 MCQs</span>
+          <span class="text-slate-300">|</span>
+          <span id="metaTimer">60 Mins</span>
+        </div>
+
+        <div class="text-left mb-4">
+          <label class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Student Full Name</label>
+          <input id="studentNameInput" type="text" placeholder="Example: Rahul Kumar"
+            class="w-full px-4 py-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm font-semibold" />
+        </div>
+
+        <button type="button" onclick="startTest()" class="w-full py-3.5 rounded-2xl font-bold text-sm brand-gradient text-white shadow-lg hover:opacity-95 active:scale-[0.98] transition">
+          Open Test Portal -&gt;
+        </button>
+
+        <p id="entryError" class="text-xs font-semibold text-rose-600 mt-3 hidden"></p>
+
+
+
+      </div>
+    </section>
+
+    <!-- 2. Interactive Test Portal -->
+    <section id="testSection" class="hidden anim-enter">
+      <div class="day-card rounded-2xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-2.5 mb-4 sm:mb-5 sticky top-[60px] sm:top-[68px] z-30">
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Candidate</p>
+          <p id="activeStudentName" class="text-xs sm:text-sm font-extrabold text-slate-900 truncate max-w-[140px] sm:max-w-[220px]">-</p>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2.5">
+          <span id="answeredBadge" class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-100">0 Solved</span>
+          <span id="skippedBadge" class="hidden sm:inline-block px-2.5 py-1 rounded-xl bg-amber-50 text-amber-700 text-[11px] font-bold border border-amber-100">0 Skipped</span>
+          <div class="px-3 py-1 rounded-xl bg-rose-50 border border-rose-200 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+            <span id="timerDisplay" class="font-mono font-extrabold text-rose-600 text-xs sm:text-base">60:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+        <div class="lg:col-span-8">
+          <div id="activeQuestionCard" class="day-card rounded-3xl p-4 sm:p-7 anim-enter"></div>
+
+          <div class="flex items-center justify-between gap-2 mt-4">
+            <button type="button" id="prevBtn" onclick="prevQuestion()" class="px-3 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 shadow-sm active:scale-95 transition">
+              &lt;- Previous
+            </button>
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <button type="button" onclick="skipQuestion()" class="px-3 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-bold bg-amber-50 border border-amber-200 text-amber-700 hover:bg-amber-100 active:scale-95 transition">
+                Skip -&gt;
+              </button>
+              <button type="button" id="nextBtn" onclick="nextQuestion()" class="px-3.5 sm:px-5 py-2.5 rounded-xl text-[11px] sm:text-xs font-bold brand-gradient text-white shadow-md active:scale-95 transition">
+                Next -&gt;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 day-card rounded-3xl p-4 sm:p-5">
+          <div class="flex items-center justify-between mb-2.5">
+            <h3 class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-slate-700">Question Palette</h3>
+            <span id="progressText" class="text-[11px] font-bold text-indigo-600">0% Done</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden mb-3.5">
+            <div id="progressBar" class="h-full brand-gradient transition-all duration-300" style="width:0%"></div>
+          </div>
+
+          <div id="questionPalette" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 sm:gap-2 max-h-48 lg:max-h-72 overflow-y-auto pr-1 mb-4"></div>
+
+          <div class="flex flex-wrap gap-3 text-[10px] font-bold text-slate-500 mb-4">
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-emerald-500 inline-block"></i> Solved</span>
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-amber-400 inline-block"></i> Skipped</span>
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-slate-200 inline-block"></i> Pending</span>
+          </div>
+
+          <button type="button" onclick="submitTest(false)" class="w-full py-3 rounded-2xl font-bold text-xs bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg active:scale-[0.98] transition">
+            Submit &amp; Lock Test
+          </button>
+        </aside>
+
+
+
+      </div>
+    </section>
+
+    <!-- 3. Locked Result, Review & Rating (Ekdum Last Me) -->
+    <section id="reviewSection" class="hidden space-y-5 anim-enter">
+      <div class="day-card rounded-[26px] sm:rounded-[28px] p-5 sm:p-8 text-center">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 mb-3">
+          Test Locked Successfully
+        </span>
+        <h2 id="reviewStudentName" class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-1">Result Summary</h2>
+        <p id="reviewSubmittedAt" class="text-xs text-slate-500 mb-5">-</p>
+
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 max-w-md mx-auto">
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+            <p class="text-xl sm:text-2xl font-black text-emerald-600" id="resCorrect">0</p>
+            <p class="text-[11px] font-bold text-emerald-700">Right</p>
+          </div>
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-rose-50 border border-rose-200">
+            <p class="text-xl sm:text-2xl font-black text-rose-600" id="resWrong">0</p>
+            <p class="text-[11px] font-bold text-rose-700">Wrong</p>
+          </div>
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+            <p class="text-xl sm:text-2xl font-black text-amber-600" id="resSkipped">0</p>
+            <p class="text-[11px] font-bold text-amber-700">Skipped</p>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Clickable Question Paper & Answer Key PDF Portal (Right beside Locked Test) -->
+      <div class="day-card rounded-2xl p-3.5 sm:p-4 border border-indigo-200/90 hover:border-indigo-400 transition">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <button type="button" onclick="openPdfPortal()" class="flex items-center gap-3 group flex-1 min-w-0 text-left">
+            <div class="w-10 h-10 rounded-xl brand-gradient text-white flex items-center justify-center font-extrabold text-xs shadow-sm shrink-0 group-hover:scale-105 transition">
+              PDF
+            </div>
+            <div class="min-w-0">
+              <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 group-hover:text-indigo-700 transition truncate">
+                Class 10 Maths 50 MCQ Question Paper &amp; Answer Key
+              </h3>
+              <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5 truncate">
+                Edupath &bull; Syed Muhammad Imran (8 Pages + Hints)
+              </p>
+            </div>
+          </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="openPdfPortal()" class="px-3.5 py-2 rounded-xl text-[11px] font-bold brand-gradient text-white shadow-sm hover:opacity-95 transition">
+              Open PDF
+            </button>
+            <button type="button" onclick="downloadPdfPortal()" class="px-3.5 py-2 rounded-xl text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm transition">
+              Download PDF
+            </button>
+          </div>
+        </div>
+        <p id="pdfPortalStatus" class="text-[11px] font-semibold text-rose-600 mt-2 hidden"></p>
+      </div>
+
+      <!-- Thin Locked Test Strip Portal -->
+      <div id="lockedStripPortal" class="day-card rounded-2xl px-4 py-2.5 flex items-center justify-between gap-3 border-l-4 border-l-indigo-600 cursor-pointer active:scale-[0.99] transition" onclick="toggleReviewDetails()">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
+          <div class="min-w-0">
+            <p id="stripTitle" class="text-xs font-extrabold text-slate-900 truncate">Locked Test Portal</p>
+            <p id="stripMeta" class="text-[10px] text-slate-500 truncate">Tap karke result &amp; answers dekhein</p>
+          </div>
+        </div>
+        <span id="stripBadge" class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-extrabold shrink-0">Locked</span>
+      </div>
+
+      <div id="reviewDetailsWrapper" class="space-y-5">
+      <!-- Detailed Red/Green Answer Review -->
+      <div>
+        <h3 class="text-sm font-extrabold text-slate-800 mb-3 ml-1">Detailed Answer Preview (Green = Sahi, Red = Galat)</h3>
+        <div id="reviewQuestionsList" class="space-y-3.5"></div>
+      </div>
+
+      <!-- Rating & Website Issue Box (Ekdum Last Me) -->
+      <div id="ratingBox" class="day-card rounded-[26px] sm:rounded-[28px] p-5 sm:p-6 text-center max-w-xl mx-auto">
+        <p class="text-sm font-extrabold text-slate-900 mb-1">Test kaisa tha? EDUPATH ko Rate Karein</p>
+        <p class="text-[11px] text-slate-500 mb-4">Koi website issue ya sujhav ho to neeche likhein (ye sirf Admin ko dikhega)</p>
+        <div class="flex justify-center gap-2 text-3xl mb-4" id="starContainer">
+          <button type="button" onclick="setRating(1)" class="star-btn text-slate-300" data-star="1">&#9733;</button>
+          <button type="button" onclick="setRating(2)" class="star-btn text-slate-300" data-star="2">&#9733;</button>
+          <button type="button" onclick="setRating(3)" class="star-btn text-slate-300" data-star="3">&#9733;</button>
+          <button type="button" onclick="setRating(4)" class="star-btn text-slate-300" data-star="4">&#9733;</button>
+          <button type="button" onclick="setRating(5)" class="star-btn text-slate-300" data-star="5">&#9733;</button>
+        </div>
+        <textarea id="feedbackInput" rows="2" placeholder="Test kaisa tha ya koi website issue? (Optional)"
+          class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs mb-3 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-400"></textarea>
+        <button type="button" onclick="submitRating()" class="px-6 py-2.5 rounded-xl text-xs font-bold brand-gradient text-white shadow-md">
+          Submit Rating &amp; Feedback
+        </button>
+        <p id="ratingMsg" class="text-xs font-bold text-emerald-600 mt-3 hidden"></p>
+      </div>
+
+
+
+
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Enhanced Scoreboard Modal (Top 3 Highlighted) -->
+  <div id="scoreboardModal" class="fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
+    <div class="day-card rounded-3xl w-full max-w-lg max-h-[88vh] flex flex-col overflow-hidden anim-pop">
+      <div class="p-4 sm:p-5 brand-gradient text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-base sm:text-lg leading-none">Leaderboard</h3>
+          <p id="scoreboardStatusText" class="text-[11px] font-medium text-indigo-100 mt-1">Checking access...</p>
+        </div>
+        <button type="button" onclick="closeModal('scoreboardModal')" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white font-bold">&times;</button>
+      </div>
+      <div id="scoreboardBody" class="p-3.5 sm:p-4 overflow-y-auto space-y-2.5 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div id="adminModal" class="fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
+    <div class="day-card rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-4 sm:p-6 anim-pop">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-extrabold text-base sm:text-lg text-slate-900">Admin Control Panel</h3>
+        <button type="button" onclick="closeModal('adminModal')" class="w-8 h-8 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold">&times;</button>
+      </div>
+
+      <!-- Login Form -->
+      <div id="adminLoginBox">
+        <label class="block text-xs font-bold text-slate-700 mb-1.5">Admin Password</label>
+        <input id="adminPasswordInput" type="password" placeholder="Enter admin password"
+          class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm mb-3 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        <button type="button" onclick="adminLogin()" class="w-full py-2.5 rounded-xl font-bold text-sm brand-gradient text-white">
+          Login as Admin
+        </button>
+        <p id="adminLoginError" class="text-xs font-semibold text-rose-600 mt-2 hidden"></p>
+      </div>
+
+      <!-- Admin Dashboard -->
+      <div id="adminPanelBox" class="hidden space-y-6">
+        <div class="space-y-3 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Test &amp; EDUPATH Logo Settings</h4>
+          <input id="adminTestTitle" type="text" placeholder="Test Title" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[10px] font-bold text-slate-500 mb-1">Timer (Minutes)</label>
+              <input id="adminTimer" type="number" min="1" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold" />
+            </div>
+            <div>
+              <label class="block text-[10px] font-bold text-slate-500 mb-1">Change EDUPATH Logo (Photos se)</label>
+              <input id="adminLogoInput" type="file" accept="image/*" class="w-full text-[11px] text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-1.5" />
+            </div>
+          </div>
+          <label class="flex items-center justify-between p-3 rounded-xl bg-indigo-50/70 border border-indigo-100 cursor-pointer">
+            <div>
+              <p class="text-xs font-bold text-slate-900">Public Scoreboard</p>
+              <p class="text-[11px] text-slate-500">Sirf Admin hi scoreboard public/private kar sakta hai</p>
+            </div>
+            <input id="adminPublicToggle" type="checkbox" class="w-4 h-4 accent-indigo-600" />
+          </label>
+          <button type="button" onclick="saveAdminSettings()" class="w-full py-2.5 rounded-xl font-bold text-xs bg-emerald-600 hover:bg-emerald-500 text-white">
+            Save Settings &amp; Update Logo
+          </button>
+          <p id="adminSettingsMsg" class="text-xs font-bold text-emerald-600 hidden"></p>
+        </div>
+
+        <div class="space-y-3 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Question Paper PDF Manager</h4>
+          <div class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-100 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold text-slate-900">Upload / Replace PDF</p>
+                <p id="adminPdfStatus" class="text-[11px] text-slate-500 truncate">Checking PDF status...</p>
+              </div>
+              <button type="button" onclick="downloadPdfPortal()" class="px-3.5 py-2 rounded-xl text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm shrink-0">
+                Download PDF
+              </button>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="adminPdfInput" type="file" accept="application/pdf,.pdf"
+                class="flex-1 text-[11px] text-slate-600 bg-white border border-slate-200 rounded-xl p-1.5" />
+              <button type="button" onclick="uploadAdminPdf()" class="px-4 py-2 rounded-xl text-xs font-bold brand-gradient text-white shadow-sm shrink-0">
+                Upload PDF
+              </button>
+            </div>
+            <p id="adminPdfMsg" class="text-[11px] font-bold hidden"></p>
+          </div>
+        </div>
+
+        <div class="pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 mb-2">All Attempts, Locked Folders &amp; Ratings (Admin Only)</h4>
+          <div id="adminFoldersList" class="space-y-2 max-h-56 overflow-y-auto pr-1"></div>
+        </div>
+
+        <div class="space-y-2.5 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Add New MCQ Question</h4>
+          <textarea id="newQ" rows="2" placeholder="Question yahan likhein..." class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs"></textarea>
+          <div class="grid grid-cols-2 gap-2">
+            <input id="optA" type="text" placeholder="Option A" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optB" type="text" placeholder="Option B" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optC" type="text" placeholder="Option C" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optD" type="text" placeholder="Option D" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+          </div>
+          <div class="flex gap-2">
+            <select id="correctOpt" class="flex-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold">
+              <option value="A">Correct: A</option>
+              <option value="B">Correct: B</option>
+              <option value="C">Correct: C</option>
+              <option value="D">Correct: D</option>
+            </select>
+            <button type="button" onclick="addQuestion()" class="px-5 py-2 rounded-xl font-bold text-xs brand-gradient text-white">+ Add MCQ</button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-600 mb-2">Current Questions</h4>
+          <div id="adminQuestionsList" class="space-y-2 max-h-40 overflow-y-auto pr-1"></div>
+        </div>
+
+        <button type="button" onclick="adminLogout()" class="w-full py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100">
+          Logout Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let appState = { settings: {}, is_admin: false, questions: [], scores: [] };
+    let currentStudent = "";
+    let selectedAnswers = {};
+    let skippedSet = new Set();
+    let currentIdx = 0;
+    let timerInterval = null;
+    let chosenRating = 0;
+    let lockedReviewData = null;
+    function formatMath(text) {
+      if (!text) return "";
+      let s = String(text);
+      // Exact crisp nested radical for Q13
+      s = s.replace(/sqrt\(\s*6\s*\+\s*sqrt\(\s*6\s*\+\s*sqrt\(\s*6\s*\+\s*\.\.\.\s*\)\s*\)\s*\)/g,
+        '<span class="inline-flex items-center align-middle mx-1 font-semibold">' +
+          '<span class="text-lg leading-none mr-0.5">&radic;</span>' +
+          '<span class="border-t-2 border-slate-800 px-1.5 pt-0.5 inline-flex items-center gap-0.5">6 + ' +
+            '<span class="text-base leading-none">&radic;</span>' +
+            '<span class="border-t border-slate-800 px-1 pt-0.5 inline-flex items-center gap-0.5">6 + ' +
+              '<span class="text-sm leading-none">&radic;</span>' +
+              '<span class="border-t border-slate-800 px-1 pt-0.5">6 + &hellip;</span>' +
+            '</span>' +
+          '</span>' +
+        '</span>'
+      );
+      // General sqrt(...) handler (run twice for simple nesting)
+      for (let k = 0; k < 2; k++) {
+        s = s.replace(/sqrt\(([^()]+)\)/g, '<span class="inline-flex items-center align-middle"><span class="font-bold mr-0.5">&radic;</span><span class="border-t border-current px-0.5 leading-tight">$1</span></span>');
+      }
+      s = s.replace(/\bpi\b/g, '&pi;');
+      s = s.replace(/\btheta\b/g, '&theta;');
+      s = s.replace(/\balpha\b/g, '&alpha;');
+      s = s.replace(/\bbeta\b/g, '&beta;');
+      s = s.replace(/\bdeg\b/g, '&deg;');
+      s = s.replace(/_([a-zA-Z0-9]+)/g, '<sub class="text-[0.72em] leading-none">$1</sub>');
+      s = s.replace(/\^([a-zA-Z0-9()+-]+)/g, (m, exp) => {
+        const clean = exp.replace(/[()]/g, "");
+        return `<sup class="text-[0.72em] font-bold leading-none ml-0.5">${clean}</sup>`;
+      });
+      return s;
+    }
+
+
+
+    function getQuestionFigureSVG(qText) {
+      if (!qText) return "";
+      const t = String(qText);
+      const wrap = (svg, caption) => `
+        <div class="my-4 p-3 sm:p-4 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col items-center justify-center">
+          <div class="w-full max-w-[300px] sm:max-w-[320px] flex justify-center">${svg}</div>
+          ${caption ? `<p class="text-[11px] font-bold text-slate-500 mt-2 text-center">${caption}</p>` : ""}
+        </div>`;
+
+      // Fig. 1 (Q5): Parabola y = p(x) passing through (-1,0), (3,0), (0,-3)
+      if (/\bFig\.\s*1(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 190" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="80" x2="245" y2="80" stroke="#94a3b8" stroke-width="1.5"/>
+            <line x1="100" y1="15" x2="100" y2="178" stroke="#94a3b8" stroke-width="1.5"/>
+            <text x="248" y="84" font-size="11" font-weight="700" fill="#475569">x</text>
+            <text x="95" y="12" font-size="11" font-weight="700" fill="#475569">y</text>
+            <path d="M 48 16 Q 130 220 212 16" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+            <circle cx="70" cy="80" r="3.5" fill="#0f172a"/>
+            <text x="54" y="96" font-size="11" font-weight="700" fill="#0f172a">-1</text>
+            <circle cx="190" cy="80" r="3.5" fill="#0f172a"/>
+            <text x="193" y="96" font-size="11" font-weight="700" fill="#0f172a">3</text>
+            <circle cx="100" cy="128" r="3.5" fill="#0f172a"/>
+            <text x="76" y="132" font-size="11" font-weight="700" fill="#0f172a">-3</text>
+          </svg>`, "Fig. 1: y = p(x)");
+      }
+      // Fig. 2 (Q9): Lines x+y=5 and 2x-y=4 with y-axis shaded triangle
+      if (/\bFig\.\s*2(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 200" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="70,35 130,71 70,175" fill="#dbeafe" opacity="0.85"/>
+            <line x1="20" y1="100" x2="240" y2="100" stroke="#94a3b8" stroke-width="1.4"/>
+            <line x1="70" y1="15" x2="70" y2="190" stroke="#94a3b8" stroke-width="1.4"/>
+            <text x="55" y="114" font-size="10" font-weight="700" fill="#475569">O</text>
+            <line x1="40" y1="17" x2="205" y2="116" stroke="#2563eb" stroke-width="2.2"/>
+            <text x="195" y="96" font-size="10" font-weight="700" fill="#1e3a8a">x + y = 5</text>
+            <line x1="55" y1="190" x2="170" y2="25" stroke="#2563eb" stroke-width="2.2"/>
+            <text x="155" y="42" font-size="10" font-weight="700" fill="#1e3a8a">2x - y = 4</text>
+          </svg>`, "Fig. 2: Shaded triangle bounded by lines and y-axis");
+      }
+      // Fig. 3 (Q21): Triangle ABC with DE || BC
+      if (/\bFig\.\s*3(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 175" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="130,22 30,150 230,150" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <line x1="75" y1="92" x2="185" y2="92" stroke="#2563eb" stroke-width="2"/>
+            <text x="126" y="15" font-size="12" font-weight="700" fill="#0f172a">A</text>
+            <text x="16" y="154" font-size="12" font-weight="700" fill="#0f172a">B</text>
+            <text x="234" y="154" font-size="12" font-weight="700" fill="#0f172a">C</text>
+            <text x="58" y="96" font-size="11" font-weight="700" fill="#0f172a">D</text>
+            <text x="190" y="96" font-size="11" font-weight="700" fill="#0f172a">E</text>
+            <text x="86" y="55" font-size="11" font-weight="700" fill="#1e40af">x</text>
+            <text x="165" y="55" font-size="11" font-weight="700" fill="#1e40af">x + 2</text>
+            <text x="28" y="126" font-size="11" font-weight="700" fill="#1e40af">x - 2</text>
+            <text x="202" y="126" font-size="11" font-weight="700" fill="#1e40af">x - 1</text>
+          </svg>`, "Fig. 3: DE || BC");
+      }
+      // Fig. 4 (Q22): Trapezium ABCD with diagonals intersecting at O
+      if (/\bFig\.\s*4(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 165" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="65,30 195,30 235,140 25,140" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <line x1="25" y1="140" x2="195" y2="30" stroke="#2563eb" stroke-width="1.8"/>
+            <line x1="235" y1="140" x2="65" y2="30" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="13" y="144" font-size="12" font-weight="700">A</text>
+            <text x="239" y="144" font-size="12" font-weight="700">B</text>
+            <text x="198" y="25" font-size="12" font-weight="700">C</text>
+            <text x="51" y="25" font-size="12" font-weight="700">D</text>
+            <text x="126" y="66" font-size="11" font-weight="700" fill="#1e40af">O</text>
+          </svg>`, "Fig. 4: Trapezium ABCD (AB || DC)");
+      }
+      // Fig. 5 (Q23): Right triangle BAC, AD perp BC, BD=4, DC=9
+      if (/\bFig\.\s*5(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 155" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="95,22 28,128 232,128" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <line x1="95" y1="22" x2="95" y2="128" stroke="#2563eb" stroke-width="2"/>
+            <rect x="95" y="118" width="10" height="10" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+            <text x="90" y="16" font-size="12" font-weight="700">A</text>
+            <text x="14" y="132" font-size="12" font-weight="700">B</text>
+            <text x="236" y="132" font-size="12" font-weight="700">C</text>
+            <text x="91" y="144" font-size="11" font-weight="700">D</text>
+            <text x="58" y="144" font-size="11" font-weight="700" fill="#1e40af">4</text>
+            <text x="160" y="144" font-size="11" font-weight="700" fill="#1e40af">9</text>
+          </svg>`, "Fig. 5: angle BAC = 90°, AD perp BC");
+      }
+      // Fig. 6 (Q26): Circle radius 5, chord PQ=8, tangents at P and Q meeting at T
+      if (/\bFig\.\s*6(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 175" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="95" cy="88" r="62" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <circle cx="95" cy="88" r="2.8" fill="#0f172a"/>
+            <line x1="95" y1="88" x2="132" y2="38" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="132" y1="38" x2="132" y2="138" stroke="#2563eb" stroke-width="2.2"/>
+            <line x1="132" y1="38" x2="218" y2="88" stroke="#0ea5e9" stroke-width="2"/>
+            <line x1="132" y1="138" x2="218" y2="88" stroke="#0ea5e9" stroke-width="2"/>
+            <text x="79" y="92" font-size="11" font-weight="700">O</text>
+            <text x="103" y="64" font-size="11" font-weight="700" fill="#475569">5</text>
+            <text x="128" y="30" font-size="11" font-weight="700">P</text>
+            <text x="128" y="154" font-size="11" font-weight="700">Q</text>
+            <text x="137" y="92" font-size="11" font-weight="700" fill="#1e40af">8</text>
+            <text x="223" y="92" font-size="11" font-weight="700">T</text>
+          </svg>`, "Fig. 6: lengths in cm");
+      }
+      // Fig. 7 (Q27): Incircle of triangle ABC radius 4 cm, BD=8 cm, DC=6 cm
+      if (/\bFig\.\s*7(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="150,20 26,155 224,155" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <circle cx="132" cy="112" r="43" fill="none" stroke="#2563eb" stroke-width="2"/>
+            <circle cx="132" cy="112" r="2.8" fill="#0f172a"/>
+            <line x1="132" y1="112" x2="132" y2="155" stroke="#64748b" stroke-width="1.5"/>
+            <text x="147" y="15" font-size="11" font-weight="700">A</text>
+            <text x="13" y="159" font-size="11" font-weight="700">B</text>
+            <text x="229" y="159" font-size="11" font-weight="700">C</text>
+            <text x="128" y="172" font-size="11" font-weight="700">D</text>
+            <text x="137" y="138" font-size="10" font-weight="700" fill="#475569">4 cm</text>
+            <text x="66" y="172" font-size="10" font-weight="700" fill="#1e40af">8 cm</text>
+            <text x="172" y="172" font-size="10" font-weight="700" fill="#1e40af">6 cm</text>
+          </svg>`, "Fig. 7: incircle of triangle ABC");
+      }
+      // Fig. 8 (Q35): Tower BT, angles 30 and 60, PQ = 20 m
+      if (/\bFig\.\s*8(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 165" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="22,135 225,135 225,22" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <line x1="150" y1="135" x2="225" y2="22" stroke="#2563eb" stroke-width="1.8"/>
+            <rect x="215" y="125" width="10" height="10" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+            <text x="13" y="142" font-size="11" font-weight="700">P</text>
+            <text x="146" y="150" font-size="11" font-weight="700">Q</text>
+            <text x="229" y="140" font-size="11" font-weight="700">B</text>
+            <text x="229" y="24" font-size="11" font-weight="700">T</text>
+            <text x="64" y="128" font-size="10" font-weight="700">30°</text>
+            <text x="164" y="128" font-size="10" font-weight="700">60°</text>
+            <text x="78" y="152" font-size="10" font-weight="700" fill="#1e40af">20 m</text>
+          </svg>`, "Fig. 8: BT is a tower");
+      }
+      // Fig. 9 (Q36): Building 7m and Tower, elevation 60 deg, depression 45 deg
+      if (/\bFig\.\s*9(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 260 190" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="165" x2="240" y2="165" stroke="#94a3b8" stroke-width="1.4"/>
+            <line x1="75" y1="100" x2="75" y2="165" stroke="#0f172a" stroke-width="2"/>
+            <line x1="150" y1="18" x2="150" y2="165" stroke="#0f172a" stroke-width="2"/>
+            <line x1="75" y1="100" x2="150" y2="100" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <line x1="75" y1="100" x2="150" y2="18" stroke="#2563eb" stroke-width="1.8"/>
+            <line x1="75" y1="100" x2="150" y2="165" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="26" y="102" font-size="10" font-weight="700">Building</text>
+            <text x="158" y="92" font-size="10" font-weight="700">Tower</text>
+            <text x="50" y="138" font-size="10" font-weight="700" fill="#1e40af">7 m</text>
+            <text x="84" y="95" font-size="10" font-weight="700">60°</text>
+            <text x="84" y="114" font-size="10" font-weight="700">45°</text>
+          </svg>`, "Fig. 9: Building and Tower");
+      }
+      // Fig. 10 (Q38): Circle r=14 cm, quadrant AOB=90 deg, shaded minor segment
+      if (/\bFig\.\s*10(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 220 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="110" cy="95" r="70" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <path d="M 110 25 A 70 70 0 0 1 180 95 L 110 25 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+            <line x1="110" y1="95" x2="110" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+            <line x1="110" y1="95" x2="180" y2="95" stroke="#0f172a" stroke-width="1.8"/>
+            <rect x="110" y="85" width="10" height="10" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+            <text x="96" y="102" font-size="11" font-weight="700">O</text>
+            <text x="106" y="18" font-size="11" font-weight="700">B</text>
+            <text x="184" y="99" font-size="11" font-weight="700">A</text>
+            <text x="128" y="110" font-size="10" font-weight="700" fill="#1e40af">14 cm</text>
+          </svg>`, "Fig. 10: Minor segment, angle AOB = 90°");
+      }
+      // Fig. 11 (Q40): Circle r=21 cm, central angle 120 deg, shaded segment
+      if (/\bFig\.\s*11(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 220 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="110" cy="98" r="70" fill="none" stroke="#0f172a" stroke-width="2"/>
+            <path d="M 49 63 A 70 70 0 0 1 171 63 L 49 63 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+            <line x1="110" y1="98" x2="49" y2="63" stroke="#0f172a" stroke-width="1.6"/>
+            <line x1="110" y1="98" x2="171" y2="63" stroke="#0f172a" stroke-width="1.6"/>
+            <text x="36" y="64" font-size="11" font-weight="700">A</text>
+            <text x="176" y="64" font-size="11" font-weight="700">B</text>
+            <text x="106" y="114" font-size="11" font-weight="700">O</text>
+            <text x="98" y="80" font-size="10" font-weight="700">120°</text>
+            <text x="138" y="82" font-size="10" font-weight="700" fill="#1e40af">21 cm</text>
+          </svg>`, "Fig. 11: Shaded segment, r = 21 cm, angle = 120°");
+      }
+      // Fig. 12 (Q41): Toy (cone on hemisphere), r=3.5 cm, total height 15.5 cm
+      if (/\bFig\.\s*12(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 220 190" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="90,22 52,135 128,135" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+            <path d="M 52 135 A 38 38 0 0 0 128 135" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+            <line x1="52" y1="135" x2="90" y2="135" stroke="#94a3b8" stroke-dasharray="4 3"/>
+            <line x1="90" y1="135" x2="128" y2="135" stroke="#0f172a" stroke-width="1.4"/>
+            <line x1="150" y1="22" x2="150" y2="173" stroke="#94a3b8" stroke-width="1.4"/>
+            <text x="68" y="150" font-size="10" font-weight="700" fill="#1e40af">3.5 cm</text>
+            <text x="158" y="102" font-size="10" font-weight="700" fill="#1e40af">15.5 cm</text>
+          </svg>`, "Fig. 12: toy (cone on hemisphere)");
+      }
+      // Fig. 13 (Q42): Scooped cylinder, r=3.5 cm, h=10 cm
+      if (/\bFig\.\s*13(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 220 190" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="98" cy="40" rx="48" ry="12" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+            <path d="M 50 40 L 50 155 A 48 12 0 0 0 146 155 L 146 40" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+            <path d="M 50 40 A 48 44 0 0 0 146 40" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <path d="M 50 155 A 48 44 0 0 1 146 155" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="72" y="20" font-size="10" font-weight="700" fill="#1e40af">r = 3.5 cm</text>
+            <text x="156" y="102" font-size="10" font-weight="700" fill="#1e40af">10 cm</text>
+          </svg>`, "Fig. 13: scooped cylinder");
+      }
+      // Fig. 14 (Q44 & Q45): Histogram of marks (0-10:5, 10-20:8, 20-30:15, 30-40:12, 40-50:6)
+      if (/\bFig\.\s*14(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 280 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+            <line x1="30" y1="150" x2="265" y2="150" stroke="#94a3b8" stroke-width="1.5"/>
+            <line x1="30" y1="20" x2="30" y2="150" stroke="#94a3b8" stroke-width="1.5"/>
+            <text x="8" y="22" font-size="9" font-weight="700" fill="#475569">Freq.</text>
+            <rect x="30" y="110" width="44" height="40" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="48" y="104" font-size="10" font-weight="700">5</text>
+            <rect x="74" y="86" width="44" height="64" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="92" y="80" font-size="10" font-weight="700">8</text>
+            <rect x="118" y="30" width="44" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="134" y="24" font-size="10" font-weight="700">15</text>
+            <rect x="162" y="54" width="44" height="96" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="178" y="48" font-size="10" font-weight="700">12</text>
+            <rect x="206" y="102" width="44" height="48" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+            <text x="224" y="96" font-size="10" font-weight="700">6</text>
+            <text x="27" y="165" font-size="10" font-weight="700">0</text>
+            <text x="68" y="165" font-size="10" font-weight="700">10</text>
+            <text x="112" y="165" font-size="10" font-weight="700">20</text>
+            <text x="156" y="165" font-size="10" font-weight="700">30</text>
+            <text x="200" y="165" font-size="10" font-weight="700">40</text>
+            <text x="244" y="165" font-size="10" font-weight="700">50</text>
+          </svg>`, "Fig. 14: marks of students");
+      }
+      // Fig. 15 (Q50): Fair spinner with 8 equal sectors numbered 1-8
+      if (/\bFig\.\s*15(?!\d)/.test(t)) {
+        return wrap(`
+          <svg viewBox="0 0 200 200" class="w-full max-w-[200px] h-auto" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="82" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+            <line x1="100" y1="18" x2="100" y2="182" stroke="#0f172a" stroke-width="1.5"/>
+            <line x1="18" y1="100" x2="182" y2="100" stroke="#0f172a" stroke-width="1.5"/>
+            <line x1="42" y1="42" x2="158" y2="158" stroke="#0f172a" stroke-width="1.5"/>
+            <line x1="158" y1="42" x2="42" y2="158" stroke="#0f172a" stroke-width="1.5"/>
+            <circle cx="100" cy="100" r="3" fill="#0f172a"/>
+            <text x="140" y="84" font-size="13" font-weight="700">1</text>
+            <text x="116" y="54" font-size="13" font-weight="700">2</text>
+            <text x="74" y="54" font-size="13" font-weight="700">3</text>
+            <text x="50" y="84" font-size="13" font-weight="700">4</text>
+            <text x="50" y="126" font-size="13" font-weight="700">5</text>
+            <text x="74" y="156" font-size="13" font-weight="700">6</text>
+            <text x="116" y="156" font-size="13" font-weight="700">7</text>
+            <text x="140" y="126" font-size="13" font-weight="700">8</text>
+          </svg>`, "Fig. 15: fair spinner, equal sectors");
+      }
+      return "";
+    }
+
+    async function loadState() {
+      try {
+        const res = await fetch("/api/state", { credentials: "same-origin", cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && Array.isArray(data.questions)) {
+          appState = data;
+          applyBranding(appState.settings || {});
+          document.getElementById("metaQuestions").textContent = `${appState.questions.length} MCQs`;
+          document.getElementById("metaTimer").textContent = `${(appState.settings && appState.settings.timer_minutes) || 60} Mins`;
+        }
+      } catch (err) {
+        console.error("Failed to load state:", err);
+      }
+    }
+
+    function applyBranding(s) {
+      document.getElementById("testTitleDisplay").textContent = s.test_title || "Class 10 Maths Standard: 50 PYQ & Figure MCQs";
+      const hasLogo = Boolean(s.logo_url && s.logo_url.length > 0);
+      ["navLogo", "entryLogo"].forEach(id => {
+        const el = document.getElementById(id);
+        const fb = document.getElementById(id + "Fallback");
+        if (hasLogo) {
+          el.src = s.logo_url + "?t=" + Date.now();
+          el.classList.remove("hidden");
+          fb.classList.add("hidden");
+        } else {
+          el.classList.add("hidden");
+          fb.classList.remove("hidden");
+        }
+      });
+    }
+
+    async function startTest() {
+      const name = document.getElementById("studentNameInput").value.trim();
+      const err = document.getElementById("entryError");
+      err.classList.add("hidden");
+
+      if (!name) {
+        err.textContent = "Kripya apna poora naam likhein!";
+        err.classList.remove("hidden");
+        return;
+      }
+
+      try {
+        await loadState();
+        const res = await fetch("/api/start-test", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          err.textContent = data.msg || "Test start nahi ho saka.";
+          err.classList.remove("hidden");
+          return;
+        }
+
+        if (data.locked) {
+          currentStudent = data.student_name;
+          showReviewScreen(data);
+          return;
+        }
+
+        if (!appState.questions || appState.questions.length === 0) {
+          err.textContent = "Abhi koi question add nahi hai. Admin se contact karein.";
+          err.classList.remove("hidden");
+          return;
+        }
+
+        currentStudent = data.name;
+        selectedAnswers = {};
+        skippedSet = new Set();
+        currentIdx = 0;
+        document.getElementById("activeStudentName").textContent = currentStudent;
+        document.getElementById("entrySection").classList.add("hidden");
+        document.getElementById("reviewSection").classList.add("hidden");
+        document.getElementById("testSection").classList.remove("hidden");
+        renderCurrentQuestion();
+        renderPalette();
+        startTimer(((appState.settings && appState.settings.timer_minutes) || 60) * 60);
+      } catch (e) {
+        err.textContent = "Server se connect nahi ho paya. Kripya dobara koshish karein.";
+        err.classList.remove("hidden");
+      }
+    }
+
+    function renderCurrentQuestion() {
+      const qs = appState.questions || [];
+      const card = document.getElementById("activeQuestionCard");
+      if (!qs.length) {
+        card.innerHTML = `<p class="text-sm text-slate-500 text-center py-8">Abhi questions add nahi hue hain.</p>`;
+        return;
+      }
+      if (currentIdx < 0) currentIdx = 0;
+      if (currentIdx >= qs.length) currentIdx = qs.length - 1;
+
+      const q = qs[currentIdx];
+      const qidStr = String(q.id);
+      card.classList.remove("anim-enter");
+      void card.offsetWidth;
+      card.classList.add("anim-enter");
+
+      card.innerHTML = `
+        <div class="flex items-center justify-between mb-3.5">
+          <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] sm:text-xs font-extrabold border border-indigo-100">
+            Question ${currentIdx + 1} of ${qs.length}
+          </span>
+          ${skippedSet.has(qidStr) && !selectedAnswers[qidStr] ? `<span class="text-[11px] font-bold text-amber-600">Skipped</span>` : ""}
+        </div>
+        <h3 class="text-sm sm:text-lg font-extrabold text-slate-900 leading-snug mb-2">${formatMath(q.question)}</h3>
+        ${getQuestionFigureSVG(q.question)}
+        <div class="space-y-2.5 sm:space-y-3">
+          ${["A", "B", "C", "D"].map(opt => {
+            const val = q["opt_" + opt.toLowerCase()];
+            const isSel = selectedAnswers[qidStr] === opt ? "selected" : "";
+            return `
+              <button type="button" onclick="selectOption('${qidStr}', '${opt}')"
+                class="option-btn ${isSel} w-full text-left p-3 sm:p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 flex items-center gap-3 text-xs sm:text-sm font-semibold text-slate-700">
+                <span class="opt-badge w-7 h-7 rounded-xl border border-slate-300 bg-white flex items-center justify-center text-xs font-extrabold text-slate-600 shrink-0">${opt}</span>
+                <span class="leading-snug">${formatMath(val)}</span>
+              </button>`;
+          }).join("")}
+        </div>
+      `;
+
+      document.getElementById("prevBtn").disabled = currentIdx === 0;
+      document.getElementById("prevBtn").classList.toggle("opacity-50", currentIdx === 0);
+      document.getElementById("nextBtn").textContent = currentIdx === qs.length - 1 ? "Submit ->" : "Next ->";
+    }
+
+    function selectOption(qId, opt) {
+      const id = String(qId);
+      selectedAnswers[id] = opt;
+      skippedSet.delete(id);
+      renderCurrentQuestion();
+      renderPalette();
+    }
+
+    function skipQuestion() {
+      const qs = appState.questions || [];
+      if (!qs.length) return;
+      const qidStr = String(qs[currentIdx].id);
+      if (!selectedAnswers[qidStr]) skippedSet.add(qidStr);
+      if (currentIdx < qs.length - 1) currentIdx++;
+      renderCurrentQuestion();
+      renderPalette();
+    }
+
+    function prevQuestion() {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderCurrentQuestion();
+        renderPalette();
+      }
+    }
+
+    function nextQuestion() {
+      const qs = appState.questions || [];
+      if (currentIdx < qs.length - 1) {
+        currentIdx++;
+        renderCurrentQuestion();
+        renderPalette();
+      } else {
+        submitTest(false);
+      }
+    }
+
+    function jumpTo(idx) {
+      currentIdx = idx;
+      renderCurrentQuestion();
+      renderPalette();
+    }
+
+    function renderPalette() {
+      const qs = appState.questions || [];
+      const solvedCount = Object.keys(selectedAnswers).length;
+      const skippedCount = skippedSet.size;
+      const pct = qs.length ? Math.round((solvedCount / qs.length) * 100) : 0;
+
+      document.getElementById("answeredBadge").textContent = `${solvedCount} Solved`;
+      document.getElementById("skippedBadge").textContent = `${skippedCount} Skipped`;
+      document.getElementById("progressText").textContent = `${pct}% Done`;
+      document.getElementById("progressBar").style.width = `${pct}%`;
+
+      document.getElementById("questionPalette").innerHTML = qs.map((q, i) => {
+        const qidStr = String(q.id);
+        let cls = "bg-slate-100 text-slate-600 border-slate-200";
+        if (selectedAnswers[qidStr]) cls = "bg-emerald-500 text-white border-emerald-500 shadow-sm";
+        else if (skippedSet.has(qidStr)) cls = "bg-amber-400 text-white border-amber-400 shadow-sm";
+        const activeRing = i === currentIdx ? "ring-2 ring-indigo-600 ring-offset-1" : "";
+        return `<button type="button" onclick="jumpTo(${i})" class="${cls} ${activeRing} h-8 sm:h-9 rounded-xl border font-extrabold text-[11px] sm:text-xs transition hover:scale-105">${i + 1}</button>`;
+      }).join("");
+    }
+
+    function startTimer(seconds) {
+      let remaining = seconds;
+      clearInterval(timerInterval);
+      const display = document.getElementById("timerDisplay");
+      const tick = () => {
+        const m = String(Math.floor(remaining / 60)).padStart(2, "0");
+        const s = String(remaining % 60).padStart(2, "0");
+        display.textContent = `${m}:${s}`;
+        if (remaining <= 0) {
+          clearInterval(timerInterval);
+          submitTest(true);
+        }
+        remaining--;
+      };
+      tick();
+      timerInterval = setInterval(tick, 1000);
+    }
+
+    async function submitTest(autoSubmit = false) {
+      if (!autoSubmit) {
+        const ok = confirm("Kya aap test submit aur lock karna chahte hain? Iske baad change nahi hoga.");
+        if (!ok) return;
+      }
+      clearInterval(timerInterval);
+      try {
+        const res = await fetch("/api/submit-test", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name: currentStudent, answers: selectedAnswers })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          showReviewScreen(data);
+        } else {
+          alert(data.msg || "Submit nahi ho saka!");
+        }
+      } catch (e) {
+        alert("Network error: Test submit nahi hua, kripya dobara try karein.");
+      }
+    }
+
+    function showReviewScreen(data) {
+      document.getElementById("entrySection").classList.add("hidden");
+      document.getElementById("testSection").classList.add("hidden");
+      document.getElementById("reviewSection").classList.remove("hidden");
+
+      document.getElementById("reviewStudentName").textContent = `${data.student_name} - Result`;
+      document.getElementById("reviewSubmittedAt").textContent = `Submitted: ${data.submitted_at}`;
+      document.getElementById("resCorrect").textContent = data.score;
+      document.getElementById("resWrong").textContent = data.wrong;
+      document.getElementById("resSkipped").textContent = data.skipped;
+
+      lockedReviewData = data;
+      document.getElementById("stripTitle").textContent = `${data.student_name} - Locked Test`;
+      document.getElementById("stripMeta").textContent = `Score: ${data.score}/${data.total} | ${data.submitted_at}`;
+      document.getElementById("reviewDetailsWrapper").classList.remove("hidden");
+      document.getElementById("ratingBox").classList.toggle("hidden", Boolean(data.has_rated));
+
+      document.getElementById("reviewQuestionsList").innerHTML = (data.review || []).map((q, idx) => {
+        const badge = q.status === "correct"
+          ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-extrabold shrink-0">Right</span>`
+          : q.status === "wrong"
+          ? `<span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-700 text-[10px] font-extrabold shrink-0">Wrong</span>`
+          : `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-700 text-[10px] font-extrabold shrink-0">Skipped</span>`;
+
+        return `
+          <div class="day-card rounded-3xl p-4 sm:p-5">
+            <div class="flex items-start justify-between gap-2 mb-3">
+              <p class="font-bold text-slate-900 text-xs sm:text-sm leading-snug">${idx + 1}. ${formatMath(q.question)}</p>
+              ${badge}
+            </div>
+            ${getQuestionFigureSVG(q.question)}
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${["A", "B", "C", "D"].map(opt => {
+                const val = q["opt_" + opt.toLowerCase()];
+                let style = "bg-slate-50 border-slate-200 text-slate-600";
+                if (opt === q.correct_opt) {
+                  style = "bg-emerald-50 border-emerald-400 text-emerald-800 font-bold";
+                } else if (opt === q.selected_opt && q.selected_opt !== q.correct_opt) {
+                  style = "bg-rose-50 border-rose-400 text-rose-800 font-bold";
+                }
+                return `
+                  <div class="p-2.5 sm:p-3 rounded-xl border text-xs flex items-center gap-2 ${style}">
+                    <span class="font-extrabold">${opt}.</span>
+                    <span>${formatMath(val)}</span>
+                  </div>`;
+              }).join("")}
+            </div>
+          </div>`;
+      }).join("");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleReviewDetails() { document.getElementById("reviewDetailsWrapper").classList.toggle("hidden"); }
+
+    function setRating(n) {
+      chosenRating = n;
+      document.querySelectorAll("#starContainer .star-btn").forEach(btn => {
+        const s = Number(btn.dataset.star);
+        btn.classList.toggle("text-amber-400", s <= n);
+        btn.classList.toggle("text-slate-300", s > n);
+      });
+    }
+
+    async function submitRating() {
+      const feedback = document.getElementById("feedbackInput").value.trim();
+      const msg = document.getElementById("ratingMsg");
+      try {
+        const res = await fetch("/api/rate-website", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name: currentStudent, rating: chosenRating, feedback })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          msg.textContent = data.msg || "Shukriya! Aapki rating EDUPATH ko bhej diya gaya hai.";
+          msg.classList.remove("hidden");
+          msg.classList.add("text-emerald-600");
+          setTimeout(() => {
+            document.getElementById("ratingBox").classList.add("hidden");
+          }, 900);
+        } else {
+          msg.textContent = data.msg || "Error!";
+          msg.classList.remove("hidden");
+          msg.classList.add("text-rose-600");
+        }
+      } catch (e) {
+        msg.textContent = "Server error!";
+        msg.classList.remove("hidden");
+      }
+    }
+
+    async function openScoreboard() {
+      await loadState();
+      const modal = document.getElementById("scoreboardModal");
+      const body = document.getElementById("scoreboardBody");
+      const status = document.getElementById("scoreboardStatusText");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      if (!appState.is_admin && appState.settings.scoreboard_public !== 1) {
+        status.textContent = "Private (Sirf Admin dekh sakte hain)";
+        body.innerHTML = `<div class="p-8 text-center text-slate-500 text-xs font-medium">Scoreboard abhi private hai. Admin public karne par hi sabko dikhega.</div>`;
+        return;
+      }
+
+      status.textContent = appState.settings.scoreboard_public === 1 ? "Public Leaderboard - Top 3 Highlighted" : "Admin Private View - Top 3 Highlighted";
+      if (!appState.scores.length) {
+        body.innerHTML = `<div class="p-8 text-center text-slate-500 text-xs">Abhi kisi ne test submit nahi kiya hai.</div>`;
+        return;
+      }
+
+      body.innerHTML = appState.scores.map((r, i) => {
+        const isTop3 = i < 3;
+        const cardCls = i === 0 ? "rank-1" : i === 1 ? "rank-2" : i === 2 ? "rank-3" : "bg-slate-50 border border-slate-200/80";
+        const badge = i === 0 ? "#1" : i === 1 ? "#2" : i === 2 ? "#3" : `#${i + 1}`;
+        const badgeCls = i === 0 ? "bg-amber-400/35 text-amber-900 text-xs" : i === 1 ? "bg-slate-300/70 text-slate-900 text-xs" : i === 2 ? "bg-orange-400/30 text-orange-900 text-xs" : "bg-indigo-100 text-indigo-700 text-xs";
+        const pct = r.total_marks ? Math.round((r.score / r.total_marks) * 100) : 0;
+
+        return `
+          <div class="flex items-center justify-between gap-2.5 p-3 sm:p-3.5 rounded-2xl ${cardCls} transition">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl ${badgeCls} font-black flex items-center justify-center shrink-0">${badge}</span>
+              <div class="min-w-0">
+                <p class="font-extrabold text-slate-900 text-xs sm:text-sm truncate flex items-center gap-1.5">
+                  ${r.student_name}
+                  ${i === 0 ? '<span class="px-1.5 py-0.5 rounded-md bg-amber-500 text-white text-[9px] font-black uppercase">Top</span>' : ''}
+                </p>
+                <p class="text-[10px] text-slate-500">${r.submitted_at}</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <p class="font-black ${isTop3 ? 'text-slate-900' : 'text-emerald-600'} text-sm sm:text-base leading-none">${r.score}/${r.total_marks}</p>
+              <p class="text-[10px] font-bold ${isTop3 ? 'text-indigo-700' : 'text-slate-400'} mt-0.5">${pct}%</p>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    async function openAdminModal() {
+      await loadState();
+      const modal = document.getElementById("adminModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      if (appState.is_admin) {
+        showAdminDashboard();
+      } else {
+        document.getElementById("adminLoginBox").classList.remove("hidden");
+        document.getElementById("adminPanelBox").classList.add("hidden");
+      }
+    }
+
+    function showAdminDashboard() {
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminPanelBox").classList.remove("hidden");
+      const s = appState.settings || {};
+      document.getElementById("adminTestTitle").value = s.test_title || "";
+      document.getElementById("adminTimer").value = s.timer_minutes || 60;
+      document.getElementById("adminPublicToggle").checked = s.scoreboard_public === 1;
+      const pdfStatus = document.getElementById("adminPdfStatus");
+      if (pdfStatus) {
+        if (s.pdf_url) {
+          pdfStatus.textContent = "Active: " + s.pdf_url;
+        } else if (appState.pdf_available) {
+          pdfStatus.textContent = "Active: Auto-detected from project folder";
+        } else {
+          pdfStatus.textContent = "No PDF uploaded yet";
+        }
+      }
+
+      const folders = document.getElementById("adminFoldersList");
+      if (!appState.scores.length) {
+        folders.innerHTML = `<p class="text-xs text-slate-400">Abhi kisi student ne test attempt nahi kiya hai.</p>`;
+      } else {
+        folders.innerHTML = appState.scores.map(r => `
+          <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+            <div class="min-w-0">
+              <p class="font-bold text-slate-900 truncate">locked_tests/${r.folder_name || 'student'}</p>
+              <p class="text-[11px] text-slate-600"><b>${r.student_name}</b> - Score: ${r.score}/${r.total_marks} (W:${r.wrong} / S:${r.skipped})</p>
+              <p class="text-[10px] text-amber-600 font-bold">
+                Rating: ${r.rating ? r.rating + '/5' + (r.feedback ? ' - ' + r.feedback : '') : 'Not rated yet'}
+              </p>
+            </div>
+            <button type="button" onclick="unlockStudent('${r.student_name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-xl bg-rose-100 text-rose-700 font-bold hover:bg-rose-200 shrink-0">
+              Unlock
+            </button>
+          </div>
+        `).join("");
+      }
+
+      document.getElementById("adminQuestionsList").innerHTML = appState.questions.map((q, i) => `
+        <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+          <span class="truncate font-medium text-slate-700">${i + 1}. ${q.question} <b class="text-emerald-600">(${q.correct_opt})</b></span>
+          <button type="button" onclick="deleteQuestion(${q.id})" class="text-rose-600 font-bold hover:underline shrink-0">Delete</button>
+        </div>
+      `).join("");
+    }
+
+    async function unlockStudent(name) {
+      await fetch("/api/admin/reset-student", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify({ name })
+      });
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function adminLogin() {
+      const password = document.getElementById("adminPasswordInput").value;
+      const err = document.getElementById("adminLoginError");
+      try {
+        const res = await fetch("/api/admin/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ password })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          err.textContent = data.msg || "Galat password!";
+          err.classList.remove("hidden");
+          return;
+        }
+        err.classList.add("hidden");
+        await loadState();
+        showAdminDashboard();
+      } catch (e) {
+        err.textContent = "Server se connect nahi ho paya!";
+        err.classList.remove("hidden");
+      }
+    }
+
+    async function saveAdminSettings() {
+      const msg = document.getElementById("adminSettingsMsg");
+      const fd = new FormData();
+      fd.append("test_title", document.getElementById("adminTestTitle").value);
+      fd.append("timer_minutes", document.getElementById("adminTimer").value);
+      fd.append("scoreboard_public", document.getElementById("adminPublicToggle").checked);
+      const logoFile = document.getElementById("adminLogoInput").files[0];
+      if (logoFile) fd.append("logo", logoFile);
+
+      const res = await fetch("/api/admin/settings", { method: "POST", credentials: "same-origin", body: fd });
+      const data = await res.json();
+      if (res.ok && data.ok) {
+        await loadState();
+        msg.textContent = "Settings & Logo successfully update ho gaye!";
+        msg.classList.remove("hidden");
+        setTimeout(() => msg.classList.add("hidden"), 2500);
+      } else {
+        alert(data.msg || "Settings save nahi ho saki.");
+      }
+    }
+
+    async function addQuestion() {
+      const payload = {
+        question: document.getElementById("newQ").value.trim(),
+        opt_a: document.getElementById("optA").value.trim(),
+        opt_b: document.getElementById("optB").value.trim(),
+        opt_c: document.getElementById("optC").value.trim(),
+        opt_d: document.getElementById("optD").value.trim(),
+        correct_opt: document.getElementById("correctOpt").value
+      };
+      if (!payload.question || !payload.opt_a || !payload.opt_b || !payload.opt_c || !payload.opt_d) {
+        alert("Kripya question aur saare 4 options bharein!");
+        return;
+      }
+      await fetch("/api/admin/add-question", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify(payload)
+      });
+      ["newQ", "optA", "optB", "optC", "optD"].forEach(id => document.getElementById(id).value = "");
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function deleteQuestion(id) {
+      await fetch(`/api/admin/delete-question/${id}`, { method: "DELETE", credentials: "same-origin" });
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function adminLogout() {
+      await fetch("/api/admin/logout", { method: "POST", credentials: "same-origin" });
+      await loadState();
+      closeModal("adminModal");
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add("hidden");
+      el.classList.remove("flex");
+    }
+
+
+    async function fetchPdfBlob() {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      if (statusEl) statusEl.classList.add("hidden");
+      const urls = [
+        "/api/answer-key-pdf",
+        "/api/download-question-paper",
+        "/static/Class%2010%20Maths%2050%20Hard%20MCQ_4.pdf",
+        "/static/Class%2010%20Maths%2050%20Hard%20MCQ.pdf"
+      ];
+      for (const url of urls) {
+        try {
+          const res = await fetch(url, { credentials: "same-origin" });
+          if (res.ok) {
+            const ct = (res.headers.get("content-type") || "").toLowerCase();
+            const blob = await res.blob();
+            if (blob.size > 200 && (ct.includes("pdf") || blob.type.includes("pdf"))) {
+              return new Blob([blob], { type: "application/pdf" });
+            }
+          }
+        } catch (_) {}
+      }
+      return null;
+    }
+
+    async function openPdfPortal() {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      const blob = await fetchPdfBlob();
+      if (blob) {
+        const url = URL.createObjectURL(blob);
+        window.open(url, "_blank", "noopener,noreferrer");
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        return;
+      }
+      if (statusEl) {
+        statusEl.textContent = "PDF file server folder me nahi mili. Project folder me PDF file rakhein.";
+        statusEl.classList.remove("hidden");
+      }
+    }
+
+    async function downloadPdfPortal() {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      const blob = await fetchPdfBlob();
+      if (blob) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "Edupath_Class_10_Maths_50_MCQ_Syed_Muhammad_Imran.pdf";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        return;
+      }
+      if (statusEl) {
+        statusEl.textContent = "Download nahi ho paya: project folder me PDF file missing hai.";
+        statusEl.classList.remove("hidden");
+      }
+    }
+
+
+    async function uploadAdminPdf() {
+      const inp = document.getElementById("adminPdfInput");
+      const msg = document.getElementById("adminPdfMsg");
+      if (!inp || !inp.files || !inp.files[0]) {
+        msg.textContent = "Pehle ek PDF file select karein.";
+        msg.className = "text-[11px] font-bold text-rose-600";
+        msg.classList.remove("hidden");
+        return;
+      }
+      const fd = new FormData();
+      fd.append("pdf", inp.files[0]);
+      try {
+        const res = await fetch("/api/admin/upload-pdf", {
+          method: "POST",
+          credentials: "same-origin",
+          body: fd
+        });
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          msg.textContent = "PDF uploaded: " + (data.filename || data.pdf_url);
+          msg.className = "text-[11px] font-bold text-emerald-600";
+          msg.classList.remove("hidden");
+          inp.value = "";
+          await loadState();
+          showAdminDashboard();
+        } else {
+          msg.textContent = data.msg || "PDF upload nahi ho saka.";
+          msg.className = "text-[11px] font-bold text-rose-600";
+          msg.classList.remove("hidden");
+        }
+      } catch (e) {
+        msg.textContent = "Server error: PDF upload fail ho gaya.";
+        msg.className = "text-[11px] font-bold text-rose-600";
+        msg.classList.remove("hidden");
+      }
+    }
+
+    loadState();
+  </script>
+</body>
+</html>
